@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Pâtisserie sur-mesure et décoration d'événements à Drancy : layer cakes, number cakes, gâteaux d'anniversaire, baby showers. 100 % sans alcool, gélatine halal. Livraison Île-de-France.">
+<meta name="description" content="Pâtisserie sur-mesure à Drancy (93) : layer cakes, number cakes, cupcakes et déco d'événements. Sans alcool, gélatine halal. Livraison Île-de-France.">
 <title>Pâtisserie sur-mesure sans alcool à Drancy | Greedy Cake</title>
 <link rel="canonical" href="https://www.greedycakeevents.fr/">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -14,14 +14,14 @@
 <meta property="og:site_name" content="Greedy Cake &amp; Events">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Pâtisserie sur-mesure sans alcool à Drancy | Greedy Cake">
-<meta property="og:description" content="Pâtisserie sur-mesure et décoration d'événements à Drancy : layer cakes, number cakes, gâteaux d'anniversaire, baby showers. 100 % sans alcool, gélatine halal. Livraison Île-de-France.">
+<meta property="og:description" content="Pâtisserie sur-mesure à Drancy (93) : layer cakes, number cakes, cupcakes et déco d'événements. Sans alcool, gélatine halal. Livraison Île-de-France.">
 <meta property="og:url" content="https://www.greedycakeevents.fr/">
 <meta property="og:image" content="https://www.greedycakeevents.fr/images/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pâtisserie sur-mesure sans alcool à Drancy | Greedy Cake">
-<meta name="twitter:description" content="Pâtisserie sur-mesure et décoration d'événements à Drancy : layer cakes, number cakes, gâteaux d'anniversaire, baby showers. 100 % sans alcool, gélatine halal. Livraison Île-de-France.">
+<meta name="twitter:description" content="Pâtisserie sur-mesure à Drancy (93) : layer cakes, number cakes, cupcakes et déco d'événements. Sans alcool, gélatine halal. Livraison Île-de-France.">
 <meta name="twitter:image" content="https://www.greedycakeevents.fr/images/og-cover.jpg">
 
 <script type="application/ld+json">
@@ -30,12 +30,15 @@
   "@type": "Bakery",
   "@id": "https://www.greedycakeevents.fr/#business",
   "name": "Greedy Cake & Events",
-  "image": "https://www.greedycakeevents.fr/images/hero-wide.jpg",
-  "logo": "https://www.greedycakeevents.fr/images/logo.png",
   "url": "https://www.greedycakeevents.fr",
+  "logo": "https://www.greedycakeevents.fr/images/logo.png",
+  "image": [
+    "https://www.greedycakeevents.fr/images/hero-wide.jpg",
+    "https://www.greedycakeevents.fr/images/gateau-layer-cake-anniversaire.jpg",
+    "https://www.greedycakeevents.fr/images/number-cake-fruits-rouges.jpg"
+  ],
   "telephone": "+33749656942",
   "email": "contact@greedycakeevents.fr",
-  "priceRange": "€€",
   "address": {
     "@type": "PostalAddress",
     "postalCode": "93700",
@@ -44,18 +47,40 @@
     "addressCountry": "FR"
   },
   "areaServed": [
-    {"@type": "City", "name": "Drancy"},
-    {"@type": "AdministrativeArea", "name": "Seine-Saint-Denis"},
-    {"@type": "AdministrativeArea", "name": "Île-de-France"}
+    {
+      "@type": "City",
+      "name": "Drancy"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Seine-Saint-Denis"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Île-de-France"
+    }
   ],
-  "openingHoursSpecification": [{
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-    "opens": "09:00",
-    "closes": "19:00"
-  }],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "09:00",
+      "closes": "19:00"
+    }
+  ],
   "hasMap": "https://g.page/r/Cesc6ubsuBHfEBM",
-  "sameAs": ["https://www.instagram.com/greedy.cake_events/","https://g.page/r/Cesc6ubsuBHfEBM"]
+  "sameAs": [
+    "https://www.instagram.com/greedy.cake_events/",
+    "https://g.page/r/Cesc6ubsuBHfEBM"
+  ]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -287,6 +312,20 @@
   /* 4 vignettes conseils */
   @media(min-width:1000px){#derniers-conseils .cards,.listing .cards{grid-template-columns:repeat(4,1fr)}}
   @media(min-width:821px) and (max-width:999px){#derniers-conseils .cards,.listing .cards{grid-template-columns:repeat(2,1fr)}}
+
+  /* questions fréquentes */
+  .faq{max-width:780px;display:grid;gap:12px}
+  .faq details{border:1px solid var(--line);border-radius:14px;background:var(--ground);padding:0 20px}
+  .faq summary{cursor:pointer;list-style:none;padding:16px 30px 16px 0;font-weight:500;color:var(--ink);position:relative}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:0;top:11px;font-size:1.35rem;color:var(--gold)}
+  .faq details[open] summary::after{content:"–"}
+  .faq details p{color:var(--ink-soft);margin:0;padding:0 0 16px}
+  .faq a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+
+  /* menu : libellés sur une ligne, burger sous 1100 px (menu complet trop large en dessous) */
+  .nav-links a,.nav-links .drop-t,.nav-right .btn{white-space:nowrap}
+  @media(max-width:1100px){.nav-links{display:none}.menubtn{display:grid}}
 </style>
 </head>
 <body>
@@ -310,6 +349,7 @@
       <a href="#savoir">Savoir-faire</a>
       <a href="galerie.html">Réalisations</a>
       <a href="conseils.html">Conseils</a>
+      <a href="qui-sommes-nous.html">Qui sommes-nous</a>
       <a href="devis.html">Devis</a>
     </nav>
     <div class="nav-right">
@@ -328,6 +368,7 @@
     <a href="#savoir">Savoir-faire</a>
     <a href="galerie.html">Réalisations</a>
     <a href="conseils.html">Conseils</a>
+    <a href="qui-sommes-nous.html">Qui sommes-nous</a>
     <a href="devis.html">Devis</a>
   </nav>
 </header>
@@ -488,6 +529,20 @@
   </div>
 </section>
 
+<!-- QUESTIONS FRÉQUENTES -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Bon à savoir</span><h2>Questions fréquentes</h2></div>
+    <div class="faq">
+      <details><summary>Combien de temps à l'avance faut-il commander ?</summary><p>Au moins une semaine avant votre événement. Plus tôt, c'est mieux pour les périodes chargées.</p></details>
+      <details><summary>Livrez-vous ?</summary><p>Oui, partout en Île-de-France. Le retrait est aussi possible à Drancy.</p></details>
+      <details><summary>Vos créations sont-elles sans alcool et halal ?</summary><p>Oui : toutes nos créations sont 100 % sans alcool, avec une gélatine et des bonbons certifiés halal. Aucun produit à base de porc. <a href="/blog/gateau-halal-sans-alcool.html">Ce que nous garantissons</a></p></details>
+      <details><summary>Quelles tailles de gâteau proposez-vous ?</summary><p>Des gâteaux de 15, 20, et 25 à 38 parts. Comptez une part par invité, plus 2 ou 3 parts de marge. <a href="/blog/combien-de-parts-gateau.html">Combien de parts prévoir</a></p></details>
+      <details><summary>Comment commander ?</summary><p>En remplissant notre <a href="devis.html">formulaire de devis en ligne</a>. Vous recevez une proposition personnalisée avec une photo de ce qui sera réalisé, puis votre commande est livrée ou à retirer à Drancy.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- CTA DEVIS -->
 <section id="devis">
   <div class="wrap">
@@ -557,9 +612,11 @@
           <h5>Contact</h5>
           <a href="gateau-anniversaire-drancy.html">Gâteaux d'anniversaire</a>
           <a href="conseils.html">Conseils</a>
+          <a href="qui-sommes-nous.html">Qui sommes-nous</a>
           <a href="devis.html">Demander un devis</a>
           <a href="https://www.instagram.com/greedy.cake_events/" target="_blank" rel="noopener">Instagram</a>
           <a href="https://wa.me/33749656942?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20sur%20une%20commande%20%F0%9F%8E%82" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="tel:+33749656942">📞 07 49 65 69 42</a>
           <a href="mentions-legales.html">Drancy (93)</a>
         </div>
       </div>
